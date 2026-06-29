@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.chart-container {
+  @apply bg-slate-700 rounded-lg p-6 border border-slate-600 shadow-lg;
+}
+
+.card {
+  @apply bg-slate-700 rounded-lg p-6 border border-slate-600 shadow-lg;
+}
+
+.status-icon {
+  @apply inline-block w-5 h-5 text-center font-bold;
+}
+
+.status-good {
+  @apply text-green-400;
+}
+
+.status-warn {
+  @apply text-yellow-400;
+}
+
+.status-bad {
+  @apply text-red-400;
+}
